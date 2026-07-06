@@ -1,0 +1,59 @@
+# Build outputs
+x64/
+x86/
+Debug/
+Release/
+out/
+build/
+bin/
+obj/
+
+# Visual Studio specific
+.vs/
+*.VC.db
+*.VC.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# CMake (if used in VS)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Logs
+*.log
+
+# Compiled Object files
+*.o
+*.obj
+
+# Static / dynamic libraries
+*.lib
+*.dll
+*.a
+*.so
+
+# Precompiled headers
+*.pch
+*.gch
+
+# Debug symbols
+*.pdb
+
+# Backup files
+*~
+*.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# VS Code (if used alongside VS)
+.vscode/
